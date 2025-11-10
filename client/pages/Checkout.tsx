@@ -99,22 +99,24 @@ export default function Checkout() {
                     </td>
                     <td className="py-4 text-right align-top">{currency(i.price)}</td>
                     <td className="py-4 text-right align-top">
-                      <div className="flex items-center justify-end gap-2">
-                        <button
-                          onClick={() => setQty(i.id, Math.max(1, i.qty - 1))}
-                          className="inline-flex items-center justify-center w-7 h-7 text-sm font-semibold text-gray-600 hover:bg-gray-200 rounded transition border border-gray-300 hover:border-gray-400"
-                          title="Decrease quantity"
-                        >
-                          −
-                        </button>
-                        <span className="w-8 text-center font-medium">{i.qty}</span>
-                        <button
-                          onClick={() => setQty(i.id, i.qty + 1)}
-                          className="inline-flex items-center justify-center w-7 h-7 text-sm font-semibold text-gray-600 hover:bg-gray-200 rounded transition border border-gray-300 hover:border-gray-400"
-                          title="Increase quantity"
-                        >
-                          +
-                        </button>
+                      <div className="flex items-center justify-end">
+                        <div className="inline-flex items-center border border-gray-300 rounded">
+                          <button
+                            onClick={() => setQty(i.id, Math.max(1, i.qty - 1))}
+                            className="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 transition border-r border-gray-300"
+                            title="Decrease quantity"
+                          >
+                            −
+                          </button>
+                          <span className="w-12 text-center font-medium text-sm">{i.qty}</span>
+                          <button
+                            onClick={() => setQty(i.id, i.qty + 1)}
+                            className="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 transition border-l border-gray-300"
+                            title="Increase quantity"
+                          >
+                            +
+                          </button>
+                        </div>
                       </div>
                     </td>
                     <td className="py-4 text-right font-semibold align-top">{currency(i.price * i.qty)}</td>
