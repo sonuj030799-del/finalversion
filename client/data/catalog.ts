@@ -6,11 +6,9 @@ export const CATEGORIES = [
   { key: "Festival Gifts", label: "Festival Gifts" },
   { key: "Occasional Gifts", label: "Occasional Gifts" },
   { key: "Charity Gifts", label: "Charity Gifts" },
-
 ] as const;
 
 export const products: Product[] = [
-
   // === PROMOTIONAL ITEMS (used by PromotionalGifts page) START ===
   // These product objects were added specifically for the Promotional Gifts page
   // and are grouped here so you can find them easily.
@@ -20,24 +18,29 @@ export const products: Product[] = [
   {
     id: "Personalized Can Glass Tumbler - COD Not Applicable",
     name: "Personalized Can Glass Tumbler - COD Not Applicable",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762591956/Gemini_Generated_Image_qevcdhqevcdhqevc_kh2cso.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762591956/Gemini_Generated_Image_qevcdhqevcdhqevc_kh2cso.png",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762591956/Gemini_Generated_Image_qevcdhqevcdhqevc_kh2cso.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762591956/Gemini_Generated_Image_qevcdhqevcdhqevc_kh2cso.png",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762592272/Gemini_Generated_Image_37f8ky37f8ky37f8_dmidym.png",
     ],
     price: 690,
     originalPrice: 1000,
     category: "promotional-gifts",
     subCategory: "everyday",
-    description: "A compact everyday utility promotional set — bottle, snack, and greeting card.",
+    description:
+      "A compact everyday utility promotional set — bottle, snack, and greeting card.",
   },
   // PROMO - subCategory: everyday
   {
     id: "PERSONALIZED INSULATED MINI FLASK - COD NOT APPLICABLE",
     name: "PERSONALIZED INSULATED MINI FLASK - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695540/Gemini_Generated_Image_vdhu7hvdhu7hvdhu_nj5ju3.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695540/Gemini_Generated_Image_vdhu7hvdhu7hvdhu_nj5ju3.png",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695540/Gemini_Generated_Image_vdhu7hvdhu7hvdhu_nj5ju3.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695540/Gemini_Generated_Image_vdhu7hvdhu7hvdhu_nj5ju3.png",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695371/DSC03466-min_1800x1800_wc1f0v.webp",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695372/DSC03454-min_1200x_coidml.webp"
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762695372/DSC03454-min_1200x_coidml.webp",
     ],
     price: 545,
     originalPrice: 600,
@@ -45,27 +48,31 @@ export const products: Product[] = [
     subCategory: "everyday",
     description: "Value everyday gift with custom branding options.",
   },
-   {
+  {
     id: "PERSONALIZED LARGE CERAMIC COFFEE MUG - COD NOT APPLICABLE",
     name: "PERSONALIZED LARGE CERAMIC COFFEE MUG - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697174/IMG_4836-min_1800x1800_ozizua.webp",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697174/IMG_4836-min_1800x1800_ozizua.webp",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697174/IMG_4836-min_1800x1800_ozizua.webp",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697174/IMG_4836-min_1800x1800_ozizua.webp",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697173/Gemini_Generated_Image_g8x9edg8x9edg8x9_qaqddu.png",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697148/IMG_4775-min_800x_mfttwl.webp"
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762697148/IMG_4775-min_800x_mfttwl.webp",
     ],
     price: 799,
-     originalPrice: 850,
+    originalPrice: 850,
     category: "promotional-gifts",
     subCategory: "everyday",
     description: "Value everyday gift with custom branding options.",
   },
-{
+  {
     id: "PERSONALIZED HAMPER - SELF-CARE GIRLIE - COD NOT APPLICABLE",
     name: "PERSONALIZED HAMPER - SELF-CARE GIRLIE - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699273/Gemini_Generated_Image_wtri9awtri9awtri_zuei4x.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699273/Gemini_Generated_Image_wtri9awtri9awtri_zuei4x.png",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699273/Gemini_Generated_Image_wtri9awtri9awtri_zuei4x.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699273/Gemini_Generated_Image_wtri9awtri9awtri_zuei4x.png",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699269/JewelleryBox_7_e3630604-01ea-4c87-88bb-ba07a2c445ec_800x_mnwddj.webp",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699276/Gemini_Generated_Image_qm3glhqm3glhqm3g_ewunzf.png"
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762699276/Gemini_Generated_Image_qm3glhqm3glhqm3g_ewunzf.png",
     ],
     price: 1900,
     originalPrice: 2150,
@@ -76,10 +83,11 @@ export const products: Product[] = [
   {
     id: "PERSONALIZED CAN GLASS TUMBLER - SNOWFLAKE - COD NOT APPLICABLE",
     name: "PERSONALIZED CAN GLASS TUMBLER - SNOWFLAKE - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700941/Gemini_Generated_Image_hzesc5hzesc5hzes_plolwf.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700941/Gemini_Generated_Image_hzesc5hzesc5hzes_plolwf.png",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700942/Gemini_Generated_Image_ra3ovbra3ovbra3o_jmqv0m.png"
-      
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700941/Gemini_Generated_Image_hzesc5hzesc5hzes_plolwf.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700941/Gemini_Generated_Image_hzesc5hzesc5hzes_plolwf.png",
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762700942/Gemini_Generated_Image_ra3ovbra3ovbra3o_jmqv0m.png",
     ],
     price: 845,
     originalPrice: 900,
@@ -90,10 +98,12 @@ export const products: Product[] = [
   {
     id: "PERSONALIZED CLEAR ZIPPER POUCH - COD NOT APPLICABLE",
     name: "PERSONALIZED CLEAR ZIPPER POUCH - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702513/Gemini_Generated_Image_aaehxgaaehxgaaeh_tampa6.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702513/Gemini_Generated_Image_aaehxgaaehxgaaeh_tampa6.png",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702513/Gemini_Generated_Image_aaehxgaaehxgaaeh_tampa6.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702513/Gemini_Generated_Image_aaehxgaaehxgaaeh_tampa6.png",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702511/Gemini_Generated_Image_d48p4ed48p4ed48p_yjkyra.png",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702510/Gemini_Generated_Image_9cbzyk9cbzyk9cbz_f0rlhe.png"
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762702510/Gemini_Generated_Image_9cbzyk9cbzyk9cbz_f0rlhe.png",
     ],
     price: 525,
     originalPrice: 600,
@@ -104,9 +114,11 @@ export const products: Product[] = [
   {
     id: "PERSONALIZED HAMPER - REGAL - COD NOT APPLICABLE",
     name: "PERSONALIZED HAMPER - REGAL - COD NOT APPLICABLE",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_exe23rexe23rexe2_alpsvk.png",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_exe23rexe23rexe2_alpsvk.png",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_pv463ipv463ipv46_cdslwy.png"
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_exe23rexe23rexe2_alpsvk.png",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_exe23rexe23rexe2_alpsvk.png",
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762704618/Gemini_Generated_Image_pv463ipv463ipv46_cdslwy.png",
     ],
     price: 1699,
     originalPrice: 1850,
@@ -114,13 +126,15 @@ export const products: Product[] = [
     subCategory: "everyday",
     description: "Value everyday gift with custom branding options.",
   },
-    {
+  {
     id: "Money Plant In Stylish Terracotta Pot",
     name: "Money Plant In Stylish Terracotta Pot",
-    image: "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705128/DSC_2761_pt1wzk.avif",
-    images: ["https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705128/DSC_2761_pt1wzk.avif",
+    image:
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705128/DSC_2761_pt1wzk.avif",
+    images: [
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705128/DSC_2761_pt1wzk.avif",
       "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705157/DSC_2762_kncklz.avif",
-      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705158/DSC_2763_h45vmf.avif"
+      "https://res.cloudinary.com/dzh2zxbvw/image/upload/v1762705158/DSC_2763_h45vmf.avif",
     ],
     price: 625,
     category: "promotional-gifts",
@@ -128,17 +142,6 @@ export const products: Product[] = [
     description: "Value everyday gift with custom branding options.",
   },
 
-  // PROMO - subCategory: travel
-  {
-    id: "promo-travel-1",
-    name: "Travel Essentials Kit - A",
-    image: "https://picsum.photos/seed/promo-travel-1/600/400",
-    images: [],
-    price: 899,
-    category: "corporates",
-    subCategory: "travel",
-    description: "Portable travel & outdoor kit — bottle, pouch and snack pack.",
-  },
   // PROMO - subCategory: travel
   {
     id: "promo-travel-2",
@@ -219,7 +222,8 @@ export const products: Product[] = [
     price: 3999,
     category: "promotional-gifts",
     subCategory: "premium",
-    description: "Deluxe premium collection with assorted dryfruits and chocolates.",
+    description:
+      "Deluxe premium collection with assorted dryfruits and chocolates.",
   },
 
   // PROMO - subCategory: apparel
@@ -293,7 +297,8 @@ export const products: Product[] = [
     price: 1799,
     category: "corporates",
     subCategory: "anniversary",
-    description: "Premium dry-fruit and chocolate hamper for milestone anniversaries.",
+    description:
+      "Premium dry-fruit and chocolate hamper for milestone anniversaries.",
   },
 
   // CORPORATE - subCategory: festival
@@ -305,7 +310,8 @@ export const products: Product[] = [
     price: 1499,
     category: "corporates",
     subCategory: "festival",
-    description: "Festive hamper suitable for corporate gifting during festivals.",
+    description:
+      "Festive hamper suitable for corporate gifting during festivals.",
   },
   {
     id: "corp-festival-2",
@@ -359,7 +365,8 @@ export const products: Product[] = [
     price: 3999,
     category: "corporates",
     subCategory: "premium",
-    description: "Executive hamper with dry fruits, chocolates and premium packaging.",
+    description:
+      "Executive hamper with dry fruits, chocolates and premium packaging.",
   },
 
   // CORPORATE - subCategory: partnership
@@ -393,7 +400,8 @@ export const products: Product[] = [
     price: 699,
     category: "corporates",
     subCategory: "eco",
-    description: "Eco-friendly corporate gifts with jute and sustainable items.",
+    description:
+      "Eco-friendly corporate gifts with jute and sustainable items.",
   },
   {
     id: "corp-eco-2",
@@ -444,7 +452,8 @@ export const products: Product[] = [
     price: 2499,
     category: "occasional-gifts",
     subCategory: "wedding",
-    description: "A curated wedding hamper with sweets, dry fruits and a congratulatory card.",
+    description:
+      "A curated wedding hamper with sweets, dry fruits and a congratulatory card.",
   },
   {
     id: "occ-wedding-2",
@@ -510,7 +519,8 @@ export const products: Product[] = [
     price: 1299,
     category: "occasional-gifts",
     subCategory: "baby-shower",
-    description: "Soft toys and pamper items curated for baby shower celebrations.",
+    description:
+      "Soft toys and pamper items curated for baby shower celebrations.",
   },
   {
     id: "occ-babyshower-2",
@@ -712,7 +722,8 @@ export const products: Product[] = [
     price: 1999,
     category: "festival-gifts",
     subCategory: "diwali-gifts",
-    description: "A celebratory Diwali hamper with sweets, diyas and dry fruits.",
+    description:
+      "A celebratory Diwali hamper with sweets, diyas and dry fruits.",
   },
   {
     id: "fest-diwali-2",
@@ -796,7 +807,8 @@ export const products: Product[] = [
     price: 1099,
     category: "festival-gifts",
     subCategory: "raksha-bandhan-hampers",
-    description: "A thoughtful Raksha Bandhan set with sweets and gift keepsakes.",
+    description:
+      "A thoughtful Raksha Bandhan set with sweets and gift keepsakes.",
   },
   {
     id: "fest-raksha-2",
@@ -1506,7 +1518,6 @@ export const products: Product[] = [
   },
 
   // === CHARITY ITEMS END ===
-
 ];
 
 export const topPicks: Product[] = products.slice(0, 8);
