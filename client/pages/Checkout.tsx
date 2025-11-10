@@ -7,7 +7,7 @@ function currency(n: number) {
 }
 
 export default function Checkout() {
-  const { state, subtotal, total, clear, setCustomMessage, remove } = useCart();
+  const { state, subtotal, total, clear, setCustomMessage, remove, setQty } = useCart();
   const [customMessages, setCustomMessages] = useState<Record<string, string>>(
     state.items.reduce((acc, item) => {
       acc[item.id] = item.customMessage || "";
