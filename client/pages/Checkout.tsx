@@ -108,7 +108,7 @@ export default function Checkout() {
                           >
                             −
                           </button>
-                          <span className="w-12 text-center font-medium text-sm">{i.qty}</span>
+                          <span className="px-6 h-8 flex items-center justify-center font-medium text-sm">{i.qty}</span>
                           <button
                             onClick={() => setQty(i.id, i.qty + 1)}
                             className="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 transition border-l border-gray-300"
