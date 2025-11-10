@@ -130,17 +130,6 @@ export const products: Product[] = [
 
   // PROMO - subCategory: travel
   {
-    id: "promo-travel-1",
-    name: "Travel Essentials Kit - A",
-    image: "https://picsum.photos/seed/promo-travel-1/600/400",
-    images: [],
-    price: 899,
-    category: "corporates",
-    subCategory: "travel",
-    description: "Portable travel & outdoor kit — bottle, pouch and snack pack.",
-  },
-  // PROMO - subCategory: travel
-  {
     id: "promo-travel-2",
     name: "Travel Essentials Kit - B",
     image: "https://picsum.photos/seed/promo-travel-2/600/400",
