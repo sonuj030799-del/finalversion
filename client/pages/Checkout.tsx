@@ -63,6 +63,7 @@ export default function Checkout() {
                   <th className="py-3 text-right font-semibold">Price</th>
                   <th className="py-3 text-right font-semibold">Qty</th>
                   <th className="py-3 text-right font-semibold">Subtotal</th>
+                  <th className="py-3 text-right font-semibold">Action</th>
                 </tr>
               </thead>
               <tbody>
